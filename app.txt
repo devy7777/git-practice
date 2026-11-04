@@ -1,1 +1,1 @@
-Initialize application 
+Initialize application header styling 
